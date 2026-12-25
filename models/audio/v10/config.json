@@ -1,0 +1,21 @@
+{
+  "model_name": "AudioCNN-V10",
+  "architecture": "AudioCNN",
+  "sample_rate": 16000,
+  "duration": 3.0,
+  "n_mels": 80,
+  "n_fft": 1024,
+  "hop_length": 256,
+  "fmin": 20,
+  "fmax": 8000,
+  "classes": [
+    "REAL",
+    "FAKE"
+  ],
+  "label_mapping": {
+    "REAL": 0,
+    "FAKE": 1
+  },
+  "internal_val_f1": 0.9988,
+  "source": "TrustLens AI Audio Deepfake Detector V10"
+}

@@ -1,0 +1,15 @@
+{
+    "project": "AUTHENTIQ AI",
+    "model": "ResNet18 + BiLSTM",
+    "input_frames": 16,
+    "image_size": 224,
+    "feature_dimension": 512,
+    "classification_threshold": 0.4,
+    "class_mapping": {
+        "REAL": 0,
+        "FAKE": 1
+    },
+    "framework": "PyTorch",
+    "input_format": "MP4",
+    "device": "cuda_if_available"
+}

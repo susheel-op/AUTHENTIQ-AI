@@ -1,0 +1,21 @@
+AUTHENTIQ AI - EfficientNetV2-S Image Classification Report
+============================================================
+Total Test Samples: 307
+
+Class 0 (REAL):
+  - True Negatives (TN): 57
+  - False Positives (FP): 106
+  - Specificity (REAL Recall): 0.3497 (34.97%)
+
+Class 1 (FAKE):
+  - True Positives (TP): 104
+  - False Negatives (FN): 40
+  - Precision (FAKE): 0.4952 (49.52%)
+  - Recall (FAKE): 0.7222 (72.22%)
+  - F1-Score (FAKE): 0.5876 (58.76%)
+
+Overall Performance:
+  - Accuracy: 0.5244 (52.44%)
+  - Balanced Accuracy: 0.5360 (53.60%)
+  - ROC-AUC: 0.5826
+============================================================

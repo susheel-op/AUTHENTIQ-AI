@@ -1,0 +1,58 @@
+# Environment & Local Overrides
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+!.env.template
+
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+
+# Node & Build Outputs
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# Datasets (Large / Private Data)
+datasets/
+datasets/*
+
+# Machine Learning Models & Checkpoints
+*.pt
+*.pth
+*.keras
+*.h5
+*.joblib
+*.ckpt
+*.onnx
+
+# Media Uploads & Temp Storage
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# Database & SQLite Storage
+*.db
+*.sqlite3
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db

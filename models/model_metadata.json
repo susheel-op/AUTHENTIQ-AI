@@ -1,0 +1,187 @@
+{
+  "image_model": {
+    "model_name": "EfficientNetV2-S",
+    "model_version": "1.0.0",
+    "modality": "image",
+    "dataset": "Real and Fake Face Detection Dataset",
+    "classes": [
+      "REAL",
+      "FAKE"
+    ],
+    "label_mapping": {
+      "REAL": 0,
+      "FAKE": 1
+    },
+    "input_size": [
+      224,
+      224,
+      3
+    ],
+    "preprocessing": "Resize((224, 224)), ToTensor(), Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])",
+    "checkpoint_path": "models/image/image_efficientnetv2s_best.pt",
+    "checkpoint_exists": true,
+    "training_date": "2026-08-25",
+    "verified_metrics": {
+      "test_accuracy": 0.5244,
+      "fake_recall": 0.7222,
+      "f1_score": 0.5876,
+      "roc_auc": 0.5826
+    }
+  },
+  "audio_model": {
+    "model_name": "AudioMLP",
+    "model_version": "1.0.0",
+    "modality": "audio",
+    "dataset": "Deepfake Voice Detection (LibriSpeech + Neural TTS)",
+    "classes": [
+      "REAL",
+      "FAKE"
+    ],
+    "label_mapping": {
+      "REAL": 0,
+      "FAKE": 1
+    },
+    "input_size": [
+      26
+    ],
+    "feature_names": [
+      "chroma_stft",
+      "rms",
+      "spectral_centroid",
+      "spectral_bandwidth",
+      "rolloff",
+      "zero_crossing_rate",
+      "mfcc1",
+      "mfcc2",
+      "mfcc3",
+      "mfcc4",
+      "mfcc5",
+      "mfcc6",
+      "mfcc7",
+      "mfcc8",
+      "mfcc9",
+      "mfcc10",
+      "mfcc11",
+      "mfcc12",
+      "mfcc13",
+      "mfcc14",
+      "mfcc15",
+      "mfcc16",
+      "mfcc17",
+      "mfcc18",
+      "mfcc19",
+      "mfcc20"
+    ],
+    "preprocessing": "Librosa 22050Hz feature extraction -> StandardScaler (models/audio/preprocessor/scaler.pkl)",
+    "checkpoint_path": "models/audio/audio_mlp_best.pt",
+    "checkpoint_exists": true,
+    "scaler_path": "models/audio/preprocessor/scaler.pkl",
+    "scaler_exists": true,
+    "training_date": "2026-08-25",
+    "verified_metrics": {
+      "test_accuracy": 0.9949,
+      "test_precision": 0.9944,
+      "test_recall": 0.9955,
+      "test_f1": 0.9949,
+      "test_roc_auc": 0.9985
+    }
+  },
+  "video_pipeline": {
+    "model_name": "Uniform Frame Sampler & Temporal Drift Analyzer",
+    "model_version": "1.0.0",
+    "modality": "video",
+    "dataset": "FaceForensics++ (Benchmark target)",
+    "classes": [
+      "REAL",
+      "SUSPICIOUS",
+      "FAKE"
+    ],
+    "input_size": "16 sampled frames x (224, 224, 3)",
+    "preprocessing": "OpenCV VideoCapture 16-frame uniform sampling -> ImageModelService Transform",
+    "checkpoint_path": "Delegates to models/image/image_efficientnetv2s_best.pt",
+    "checkpoint_exists": true,
+    "training_date": "N/A (Algorithmic pipeline)",
+    "status": "Operational"
+  },
+  "text_forensics": {
+    "model_name": "Linguistic & Stylometric Forensic Analyzer",
+    "model_version": "1.0.0",
+    "modality": "text",
+    "dataset": "Fake and Real News Dataset (Reference benchmark)",
+    "classes": [
+      "REAL",
+      "SUSPICIOUS",
+      "FAKE"
+    ],
+    "input_size": "Variable length UTF-8 string",
+    "preprocessing": "Shannon Token Entropy, Type-Token Ratio, Sentence Length Burstiness, AI Discourse Marker Density",
+    "checkpoint_path": "N/A (Transparent Linguistic Rule Engine)",
+    "checkpoint_exists": true,
+    "training_date": "N/A (Heuristic / Rule-based)",
+    "status": "Operational"
+  },
+  "multimodal_fusion": {
+    "model_name": "Dynamic Decision-Level Weighted Fusion Engine",
+    "model_version": "1.0.0",
+    "modality": "multimodal",
+    "dataset": "FakeAVCeleb (Benchmark target)",
+    "classes": [
+      "AUTHENTIC",
+      "SUSPICIOUS",
+      "MANIPULATED"
+    ],
+    "input_size": "Dynamic dictionary of active modality confidence scores",
+    "preprocessing": "Dynamic weight normalization sum(w_active) = 1.0",
+    "checkpoint_path": "N/A (Algorithmic Fusion)",
+    "checkpoint_exists": true,
+    "training_date": "N/A",
+    "status": "Operational"
+  },
+  "audio_model_v10": {
+    "model_name": "AudioCNN",
+    "model_version": "10.0.0",
+    "modality": "audio",
+    "dataset": "LibriSpeech (10k REAL) + VoxGuard (10k FAKE)",
+    "classes": [
+      "REAL",
+      "FAKE"
+    ],
+    "label_mapping": {
+      "REAL": 0,
+      "FAKE": 1
+    },
+    "input_size": [
+      1,
+      80,
+      188
+    ],
+    "preprocessing": "Centered 3.0s window @ 16kHz -> Log-Mel Spectrogram (80 mels, n_fft=1024, hop=256) -> Analytical Z-score standardization",
+    "checkpoint_path": "models/audio/v10/audio_deepfake_model_v10_cnn.pt",
+    "checkpoint_exists": true,
+    "verified_metrics": {
+      "val_accuracy": 0.9983,
+      "val_macro_f1": 0.9988
+    },
+    "status": "Primary Operational Engine",
+    "notes": "Internal validation result on balanced benchmark. External cross-domain validation recommended before making field claims."
+  },
+  "text_classifier_tfidf_lr": {
+    "model_name": "TF-IDF + Logistic Regression Text Classifier",
+    "model_version": "1.0.0",
+    "modality": "text",
+    "dataset": "AI-Generated vs Human-Authored Text Benchmark",
+    "classes": [
+      "AI",
+      "Human"
+    ],
+    "label_mapping": {
+      "AI": "FAKE",
+      "Human": "REAL"
+    },
+    "input_size": "Variable length text (up to 100,000 unigrams/bigrams)",
+    "preprocessing": "TfidfVectorizer(max_features=100000, ngram_range=(1,2), sublinear_tf=True)",
+    "checkpoint_path": "models/text/ai_text_classifier.joblib",
+    "checkpoint_exists": true,
+    "status": "Operational"
+  }
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "image_real_01",
+    "modality": "images",
+    "label": "real",
+    "filename": "real_image_01.jpg",
+    "title": "Camera Capture 01",
+    "description": "Authentic photograph with natural sensor noise distribution and optical depth of field."
+  },
+  {
+    "id": "image_real_02",
+    "modality": "images",
+    "label": "real",
+    "filename": "real_image_02.jpg",
+    "title": "Natural Landscape 02",
+    "description": "Unmodified high-resolution authentic camera capture with natural optical geometry."
+  },
+  {
+    "id": "image_fake_01",
+    "modality": "images",
+    "label": "fake",
+    "filename": "fake_image_01.png",
+    "title": "Diffusion Generated Face",
+    "description": "Latent diffusion synthesized portrait with spatial frequency spectrum anomalies."
+  },
+  {
+    "id": "image_fake_02",
+    "modality": "images",
+    "label": "fake",
+    "filename": "fake_image_02.png",
+    "title": "Generative Graphic Scene",
+    "description": "AI-generated synthetic architecture exhibiting pixel manifold interpolation artifacts."
+  },
+  {
+    "id": "audio_real_01",
+    "modality": "audio",
+    "label": "real",
+    "filename": "real_audio_01.wav",
+    "title": "Human Narrative Speech 01",
+    "description": "Natural human narrative speech recording (LibriSpeech corpus) exhibiting organic vocal formants and phoneme decay."
+  },
+  {
+    "id": "audio_real_02",
+    "modality": "audio",
+    "label": "real",
+    "filename": "real_audio_02.wav",
+    "title": "Human Conversational Voice 02",
+    "description": "Authentic human speech recording with natural pitch variation and organic articulation resonance."
+  },
+  {
+    "id": "audio_fake_01",
+    "modality": "audio",
+    "label": "fake",
+    "filename": "fake_audio_01.wav",
+    "title": "Neural Synthetic Voice 01",
+    "description": "AI-synthesized speech waveform exhibiting characteristic vocoder spectral flatness and higher-order MFCC regularities."
+  },
+  {
+    "id": "audio_fake_02",
+    "modality": "audio",
+    "label": "fake",
+    "filename": "fake_audio_02.wav",
+    "title": "FastSpeech Neural TTS 02",
+    "description": "Neural text-to-speech audio displaying synthetic pitch contours and altered acoustic harmonic energy ratios."
+  },
+  {
+    "id": "video_real_01",
+    "modality": "video",
+    "label": "real",
+    "filename": "real_video_01.mp4",
+    "title": "Broadcast Camera Clip 01",
+    "description": "Authentic optical recording with frame-to-frame temporal coherence and consistent motion flow."
+  },
+  {
+    "id": "video_real_02",
+    "modality": "video",
+    "label": "real",
+    "filename": "real_video_02.mp4",
+    "title": "Recorded Video Footage 02",
+    "description": "Live human footage with authentic temporal continuity and natural compression cadence."
+  },
+  {
+    "id": "video_fake_01",
+    "modality": "video",
+    "label": "fake",
+    "filename": "fake_video_01.mp4",
+    "title": "Face-Swap Deepfake 01",
+    "description": "DeepFaceLab facial replacement exhibiting boundary blending seams and temporal jitter."
+  },
+  {
+    "id": "video_fake_02",
+    "modality": "video",
+    "label": "fake",
+    "filename": "fake_video_02.mp4",
+    "title": "Generative Video Synthesis 02",
+    "description": "Diffusion video generator output displaying subtle physics violations and inter-frame warping."
+  },
+  {
+    "id": "text_real_01",
+    "modality": "text",
+    "label": "real",
+    "filename": "real_text_01.txt",
+    "title": "Investigative Journalism Article",
+    "description": "Human authored investigative news report with complex rhetorical shifts and varied sentence structures."
+  },
+  {
+    "id": "text_real_02",
+    "modality": "text",
+    "label": "real",
+    "filename": "real_text_02.txt",
+    "title": "Scientific Forensics Abstract",
+    "description": "Human written peer-reviewed academic abstract with dense domain-specific vocabulary."
+  },
+  {
+    "id": "text_fake_01",
+    "modality": "text",
+    "label": "fake",
+    "filename": "fake_text_01.txt",
+    "title": "GPT-4 Generated Article",
+    "description": "LLM generated text exhibiting uniform high perplexity, symmetrical structure, and predictable transitions."
+  },
+  {
+    "id": "text_fake_02",
+    "modality": "text",
+    "label": "fake",
+    "filename": "fake_text_02.txt",
+    "title": "AI Synthetic Overview",
+    "description": "Synthesized essay featuring hallmark AI transitions ('delve deeper', 'a testament to', 'crucial to remember')."
+  }
+]

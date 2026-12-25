@@ -1,0 +1,51 @@
+{
+  "seed": 42,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "epochs": 30,
+  "patience": 8,
+  "hidden_dims": [
+    128,
+    64
+  ],
+  "dropout_rate": 0.3,
+  "input_dim": 26,
+  "num_classes": 2,
+  "label_mapping": {
+    "REAL": 0,
+    "FAKE": 1
+  },
+  "inv_label_mapping": {
+    "0": "REAL",
+    "1": "FAKE"
+  },
+  "feature_cols": [
+    "chroma_stft",
+    "rms",
+    "spectral_centroid",
+    "spectral_bandwidth",
+    "rolloff",
+    "zero_crossing_rate",
+    "mfcc1",
+    "mfcc2",
+    "mfcc3",
+    "mfcc4",
+    "mfcc5",
+    "mfcc6",
+    "mfcc7",
+    "mfcc8",
+    "mfcc9",
+    "mfcc10",
+    "mfcc11",
+    "mfcc12",
+    "mfcc13",
+    "mfcc14",
+    "mfcc15",
+    "mfcc16",
+    "mfcc17",
+    "mfcc18",
+    "mfcc19",
+    "mfcc20"
+  ]
+}

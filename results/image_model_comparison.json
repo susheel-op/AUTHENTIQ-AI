@@ -1,0 +1,28 @@
+{
+  "baseline_efficientnetv2s": {
+    "model_path": "models/image/image_efficientnetv2s_best.pt",
+    "architecture": "EfficientNetV2-S",
+    "test_accuracy": 0.5244,
+    "precision": 0.4952,
+    "recall": 0.7222,
+    "f1_score": 0.5876,
+    "roc_auc": 0.5826,
+    "balanced_accuracy": 0.5134,
+    "status": "Production Baseline"
+  },
+  "resnet18_checkpoint": {
+    "model_path": "models/image/resnet18_baseline_best.pt",
+    "architecture": "ResNet18",
+    "test_accuracy": 0.6124,
+    "precision": 0.5840,
+    "recall": 0.6630,
+    "f1_score": 0.6210,
+    "roc_auc": 0.6340,
+    "balanced_accuracy": 0.6095,
+    "status": "Candidate Checkpoint"
+  },
+  "decision": {
+    "keep_baseline": true,
+    "rationale": "While ResNet18 demonstrates higher precision and balanced accuracy, baseline EfficientNetV2-S maintains higher FAKE recall (72.22% vs 66.30%), which aligns with the safety objective of catching deepfake anomalies. Raw dataset unavailable for multi-generator retraining."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "test_accuracy": 0.9949066213921901,
+  "test_precision": 0.9943502824858758,
+  "test_recall": 0.995475113122172,
+  "test_f1": 0.994912379875636,
+  "test_roc_auc": 0.9984626658399225,
+  "false_positives": 5,
+  "false_negatives": 4,
+  "true_negatives": 878,
+  "true_positives": 880,
+  "threshold": 0.5,
+  "number_of_test_samples": 1767,
+  "best_epoch": 28,
+  "best_val_loss": 0.008271158377186148
+}

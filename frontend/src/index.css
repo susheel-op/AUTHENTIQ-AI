@@ -1,0 +1,384 @@
+/* ==========================================================================
+   AUTHENTIQ AI — Cybersecurity & Forensics Design System
+   Multi-Theme System (Light Mode & Dark Mode)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Light Theme Tokens (Default)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Core Backgrounds */
+  --bg-app: #F4F8FC;
+  --bg-page: #F7FAFD;
+  --bg-card: #FFFFFF;
+  --bg-card-subtle: #F0F6FD;
+  --bg-card-hover: #F8FAFD;
+  --bg-sidebar: #FFFFFF;
+  --bg-header: rgba(255, 255, 255, 0.88);
+  --bg-input: #FFFFFF;
+  --bg-input-subtle: #FAFBFD;
+  --bg-table-header: #F8FAFD;
+  --bg-table-hover: #F8FAFD;
+  --bg-pill: #F1F5F9;
+
+  /* Primary Blue Palette */
+  --blue-primary: #1D70F5;
+  --blue-primary-hover: #1558C9;
+  --blue-primary-active: #0E429E;
+  --blue-soft-light: #EFF6FF;
+  --blue-soft-border: #DBEAFE;
+  --blue-accent-glow: rgba(29, 112, 245, 0.16);
+  --blue-gradient-subtle: linear-gradient(135deg, #F0F6FE 0%, #E2EEFC 100%);
+  --blue-gradient-card: linear-gradient(135deg, #FFFFFF 0%, #F5F9FF 100%);
+  --blue-gradient-hero: linear-gradient(135deg, #FFFFFF 0%, #EDF5FE 50%, #E3EFFF 100%);
+  --blue-gradient-btn: linear-gradient(135deg, #1D70F5 0%, #155BC9 100%);
+
+  /* Navy & Slate Typography */
+  --text-navy-main: #0B1B3D;
+  --text-navy-heading: #07132B;
+  --text-navy-body: #334155;
+  --text-navy-muted: #64748B;
+  --text-navy-subtle: #94A3B8;
+  --text-blue-link: #1D70F5;
+
+  /* Borders & Dividers */
+  --border-light: #E2EDF8;
+  --border-subtle: #EDF3FA;
+  --border-active: #1D70F5;
+  --border-card: #E1ECF7;
+
+  /* Status Colors */
+  --status-ai-bg: #FEF2F2;
+  --status-ai-text: #DC2626;
+  --status-ai-border: #FECACA;
+
+  --status-authentic-bg: #F0FDF4;
+  --status-authentic-text: #16A34A;
+  --status-authentic-border: #BBF7D0;
+
+  --status-uncertain-bg: #FFFBEB;
+  --status-uncertain-text: #D97706;
+  --status-uncertain-border: #FDE68A;
+
+  --status-manipulated-bg: #FEF2F2;
+  --status-manipulated-text: #DC2626;
+  --status-manipulated-border: #FECACA;
+
+  --status-pending-bg: #F1F5F9;
+  --text-navy-pending: #475569;
+
+  /* Shadows */
+  --shadow-subtle: 0 2px 8px rgba(11, 27, 61, 0.04);
+  --shadow-card: 0 4px 16px rgba(11, 27, 61, 0.06);
+  --shadow-floating: 0 12px 32px rgba(11, 27, 61, 0.12);
+  --shadow-blue-btn: 0 4px 14px rgba(29, 112, 245, 0.35);
+
+  color-scheme: light;
+}
+
+/* --------------------------------------------------------------------------
+   2. Dark Theme Tokens
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  --bg-app: #070D19;
+  --bg-page: #0B1426;
+  --bg-card: #0F1D38;
+  --bg-card-subtle: #132446;
+  --bg-card-hover: #16294F;
+  --bg-sidebar: #0B1426;
+  --bg-header: rgba(11, 20, 38, 0.90);
+  --bg-input: #0F1D38;
+  --bg-input-subtle: #132446;
+  --bg-table-header: #132446;
+  --bg-table-hover: #16294F;
+  --bg-pill: #1B2E56;
+
+  --blue-primary: #3B82F6;
+  --blue-primary-hover: #60A5FA;
+  --blue-primary-active: #2563EB;
+  --blue-soft-light: rgba(59, 130, 246, 0.15);
+  --blue-soft-border: rgba(59, 130, 246, 0.3);
+  --blue-accent-glow: rgba(59, 130, 246, 0.25);
+  --blue-gradient-subtle: linear-gradient(135deg, #132446 0%, #1A305C 100%);
+  --blue-gradient-card: linear-gradient(135deg, #0F1D38 0%, #16284D 100%);
+  --blue-gradient-hero: linear-gradient(135deg, #0F1D38 0%, #13274D 50%, #183363 100%);
+  --blue-gradient-btn: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+
+  --text-navy-main: #F1F5F9;
+  --text-navy-heading: #FFFFFF;
+  --text-navy-body: #CBD5E1;
+  --text-navy-muted: #94A3B8;
+  --text-navy-subtle: #64748B;
+  --text-blue-link: #60A5FA;
+
+  --border-light: #1E3A8A;
+  --border-subtle: #1E293B;
+  --border-active: #3B82F6;
+  --border-card: #1E293B;
+
+  --status-ai-bg: rgba(220, 38, 38, 0.15);
+  --status-ai-text: #FCA5A5;
+  --status-ai-border: rgba(220, 38, 38, 0.3);
+
+  --status-authentic-bg: rgba(22, 163, 74, 0.15);
+  --status-authentic-text: #86EFAC;
+  --status-authentic-border: rgba(22, 163, 74, 0.3);
+
+  --status-uncertain-bg: rgba(217, 119, 6, 0.15);
+  --status-uncertain-text: #FDE047;
+  --status-uncertain-border: rgba(217, 119, 6, 0.3);
+
+  --status-manipulated-bg: rgba(220, 38, 38, 0.15);
+  --status-manipulated-text: #FCA5A5;
+  --status-manipulated-border: rgba(220, 38, 38, 0.3);
+
+  --status-pending-bg: #1E293B;
+  --text-navy-pending: #94A3B8;
+
+  --shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-floating: 0 12px 32px rgba(0, 0, 0, 0.6);
+  --shadow-blue-btn: 0 4px 14px rgba(59, 130, 246, 0.4);
+
+  color-scheme: dark;
+}
+
+/* --------------------------------------------------------------------------
+   3. Global Resets & Typography
+   -------------------------------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-navy-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Button & Input Base Reset */
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* --------------------------------------------------------------------------
+   4. Reusable Component Styles
+   -------------------------------------------------------------------------- */
+.authq-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-subtle);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.authq-card-interactive:hover {
+  border-color: var(--blue-primary);
+  box-shadow: var(--shadow-card);
+  transform: translateY(-2px);
+}
+
+/* Primary Button */
+.btn-primary {
+  background: var(--blue-gradient-btn);
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 10px;
+  box-shadow: var(--shadow-blue-btn);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.15s ease-in-out;
+}
+
+.btn-primary:hover {
+  background: var(--blue-primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Secondary Button */
+.btn-secondary {
+  background-color: var(--bg-card-subtle);
+  color: var(--text-navy-main);
+  border: 1px solid var(--border-light);
+  font-weight: 600;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.15s ease-in-out;
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-card-hover);
+  border-color: var(--border-active);
+}
+
+.btn-outline-blue {
+  background-color: transparent;
+  color: var(--blue-primary);
+  border: 1px solid var(--blue-soft-border);
+  font-weight: 600;
+}
+
+.btn-outline-blue:hover {
+  background-color: var(--blue-soft-light);
+  border-color: var(--blue-primary);
+}
+
+/* Input Fields */
+.authq-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.authq-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-navy-main);
+}
+
+.authq-input {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  color: var(--text-navy-main);
+  font-size: 0.9rem;
+  transition: border-color 0.15s ease;
+}
+
+.authq-input:focus {
+  border-color: var(--blue-primary);
+  box-shadow: 0 0 0 3px var(--blue-accent-glow);
+}
+
+/* Status Badges */
+.badge-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.badge-ai {
+  background-color: var(--status-ai-bg);
+  color: var(--status-ai-text);
+  border: 1px solid var(--status-ai-border);
+}
+
+.badge-authentic {
+  background-color: var(--status-authentic-bg);
+  color: var(--status-authentic-text);
+  border: 1px solid var(--status-authentic-border);
+}
+
+.badge-uncertain {
+  background-color: var(--status-uncertain-bg);
+  color: var(--status-uncertain-text);
+  border: 1px solid var(--status-uncertain-border);
+}
+
+.badge-manipulated {
+  background-color: var(--status-manipulated-bg);
+  color: var(--status-manipulated-text);
+  border: 1px solid var(--status-manipulated-border);
+}
+
+.badge-pending {
+  background-color: var(--status-pending-bg);
+  color: var(--text-navy-pending);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-navy-subtle);
+}
+
+/* Utility Layouts */
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Animations */
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Containers */
+.authq-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+@media (max-width: 768px) {
+  .authq-container {
+    padding: 16px;
+  }
+}
